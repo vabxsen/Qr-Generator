@@ -1,3 +1,3 @@
 import qrcode as qr
-img = qr.make("https://x.com/vabxsen")
-img.save("vabxsen_x.png")
+img = qr.make("")  # Paste the link here
+img.save("")  # Name your img here with .png at last
