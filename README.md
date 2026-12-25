@@ -10,16 +10,15 @@ A tiny Python script that turns any link into a QR code and saves it as a pictur
    pip install "qrcode[pil]"
    ```
 
-2. Save this as `make_qr.py`, with your own link and file name:
+2. Download [`make_qr.py`](make_qr.py) and open it in any text editor. Put your link and a file name between the quotes:
 
    ```python
    import qrcode as qr
-
-   img = qr.make("https://github.com/vabxsen")  # Your link
-   img.save("my-code.png")                      # The picture's name
+   img = qr.make("https://github.com/vabxsen")  # Paste the link here
+   img.save("my-code.png")  # Name your img here with .png at last
    ```
 
-3. Run it:
+3. Run it from the folder it's in:
 
    ```bash
    python make_qr.py
@@ -27,11 +26,7 @@ A tiny Python script that turns any link into a QR code and saves it as a pictur
 
 The QR code appears as `my-code.png` in the same folder.
 
-> **Don't name the file `qrcode.py`.** That's also the library's name, so Python would load your file instead of the library and stop with an error.
-
-## Where's the code?
-
-The original script is on the [`master` branch](https://github.com/vabxsen/Qr-Generator/tree/master). It's called `qrcode.py` there, so rename it before you run it.
+> **Don't rename the script to `qrcode.py`.** That's also the library's name, so Python would load the script instead of the library and stop with an error.
 
 ---
 
